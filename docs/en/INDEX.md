@@ -1,4 +1,7 @@
 # tl;dr
 
+Run on the command line (not on a live site):
 
-Browse to dev/tasks/careful-delete-members
+    vendor/bin/sake careful-delete-members --type=test --exclude="admin@"
+
+Types: `test`, `delete`, `anonymise`.
