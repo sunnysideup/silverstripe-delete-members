@@ -8,13 +8,13 @@
 [![Monthly Downloads](https://poser.pugx.org/sunnysideup/delete-members/d/monthly)](https://packagist.org/packages/sunnysideup/delete-members)
 
 
-## Documentation
+## TL;DR
 
+Run on the command line (not on a live site):
 
+    vendor/bin/sake careful-delete-members --type=test --exclude="admin@"
 
- * [Developer Docs](docs/en/INDEX.md)
- * [User Guide](docs/en/userguide.md)
- * [API Docs](http://docs.ssmods.com/sunnysideup/delete-members/classes.xhtml)
+Types: `test`, `delete`, `anonymise`.
 
 
 ## Requirements
